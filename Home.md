@@ -1,4 +1,4 @@
-## Map generator
+## Landscape generator
 
 ### Description
 This is a mini-research project in which I tried to review most popular landscape generation and landscape process algorithms. Unfortunately, the documentation is in russian so I post only program here.
